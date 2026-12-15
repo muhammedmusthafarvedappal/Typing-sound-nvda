@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="../style.css" media="screen">
+<title>Typing Sounds NVDA 1.0.0</title>
+</head>
+<body>
+<h1>Typing Sounds NVDA</h1>
+<ul>
+<li>Author: Muhammed Musthafa RV Edappal</li>
+<li>Homepage: <a href="https://github.com/muhammedmusthafarvedappal">https://github.com/muhammedmusthafarvedappal</a></li>
+<li>NVDA compatibility: 2023.1 to 2026.1</li>
+</ul>
+<p>Typing Sounds NVDA plays a short, distinct audio cue for every character you type.
+It works immediately after installation (once NVDA restarts). There is no settings panel and nothing to configure.
+NVDA's normal typing echo is not changed.</p>
+<h2>Sounds</h2>
+<ul>
+<li>Lowercase letters a to z: each letter has its own pitch, rising from a to z.
+  Consonants sound like a plucked string, vowels (a, e, i, o, u) like a soft marimba.</li>
+<li>Capital letters A to Z: the same letter a little higher, with a quick double pluck so capitals are easy to recognise.</li>
+<li>Digits 0 to 9: short glass bell tones, each with its own pitch.</li>
+<li>Symbols: each of the 32 keyboard symbols (! " # $ % &amp; ' ( ) * + , - . / : ; &lt; = &gt; ? @ [ \ ] ^ _ ` { | } ~)
+  has its own short tap: wood blocks, metal ticks, filtered taps and soft drum hits.</li>
+<li>Space: soft thock. Enter: clunk with a small ding. Backspace: short downward swish. Tab: double wood tick.</li>
+<li>Other characters, such as Malayalam, Tamil, Arabic or accented letters: 16 kalimba-like tones spread across the characters.</li>
+</ul>
+<p>All sounds are short (about 50 to 165 milliseconds), so fast typing stays comfortable.
+They are WAV files in <code>globalPlugins/typingSoundsNVDA/sounds</code> and can be replaced with your own WAV files of the same names.</p>
+<h2>Building from source</h2>
+<ol>
+<li>Install Python 3.13, SCons and Markdown: <code>pip install scons markdown</code></li>
+<li>Optionally regenerate the sounds: <code>pip install numpy</code>, then <code>python tools/generateSounds.py</code></li>
+<li>Run <code>scons</code> in the source folder. The package <code>typingSoundsNVDA-1.0.0.nvda-addon</code> is created.</li>
+</ol>
+<h2>Changes</h2>
+<h3>1.0.0</h3>
+<ul>
+<li>Initial release.</li>
+</ul>
+</body>
+</html>
